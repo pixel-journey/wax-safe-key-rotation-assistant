@@ -33,7 +33,7 @@ const steps = [
 
 export default function SafeKeyRotationWizard() {
   const [account, setAccount] = useState('eosio');
-  const [rpcUrl, setRpcUrl] = useState(DEFAULT_RPC_URL);
+  const [rpcUrl, setRpcUrl] = useState<string>(DEFAULT_RPC_URL);
   const [currentPermissions, setCurrentPermissions] = useState<PermissionGraph>(
     () => demoSingleOwnerGraph('demo')
   );
