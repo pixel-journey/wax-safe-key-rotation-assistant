@@ -1,12 +1,13 @@
 # wax-safe-key-rotation-assistant
 
 > **Trust label:** `educational-reference`  
-> **Status:** Passes 1–10 · two-step rotation + validated updateauth 2026-12-27
+> **Status:** Passes 1–10 · two-step rotation + verified step B 2026-12-30
 
 Guided **key rotation** safety wizard for WAX/Antelope — owner/active asymmetry, multi-sig surface, WharfKit-oriented sketches.
 
 - Soft-fail multi-RPC · demos · myths · share `?a=` · MD/JSON export  
 - **Two-step plan:** add new key beside old → verify → drop old — [docs/ROTATION-SUBMIT.md](docs/ROTATION-SUBMIT.md)  
+- **Step B refused** until the new key has signed — [docs/ROTATION-VERIFY.md](docs/ROTATION-VERIFY.md). Never batch A and B.  
 - **No** auto `updateauth` broadcast · empty owner **refused** · private keys **refused**  
 
 ```bash
